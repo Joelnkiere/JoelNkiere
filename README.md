@@ -1,5 +1,5 @@
 ## Salut 👋
-Je suis Joel Nkiere, développeur full-stack passionné de Kinshasa, RDC, qui crée des expériences web modernes avec React, Tailwind CSS et plus.
+Je suis Joel Nkiere, développeur full-stack passionné, vivant à Kinshasa, RDC, qui crée des expériences web modernes avec React, Tailwind CSS et plus.
 
 -🔭 Je travaille actuellement sur des apps web responsives et je perfectionne mes compétences full-stack.
 
